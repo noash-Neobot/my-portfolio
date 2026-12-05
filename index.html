@@ -2,7 +2,6 @@
 <html>
 	<head>
 		<title>My Portfolio</title>
-		<script src="https://cdn.tailwindcss.com"></script>
 <style>
 body{
 	background-color:rgb(209, 153, 85);
@@ -15,8 +14,8 @@ h1{
 	font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
 	font-weight: 200;
 	text-align: center;
-	padding: 1em;
-	margin:100px;
+	font-size: 60px; /* Big and bold, without breaking the screen */
+	margin: 30px 0;
 }
 p{
 	text-align: center;
@@ -24,15 +23,32 @@ p{
 	font-family: Verdana, Geneva, Tahoma, sans-serif;
 	font-weight: 600;
 }
+.card{
+	background-color: rgb(152, 119, 75);
+	border:3px solid black;
+	box-shadow: 8px 8px 0px black;
+	border-radius: 10px;
+	padding: 40px;
+	max-width: 500px;
+	width:90%;
+	text-align: center;
+	margin: 40px auto;
+
+}
 button{
 	color:black;
 	background-color: antiquewhite;
 	padding:10px 20px;
+		border: 2px solid black; 
+	box-shadow: 3px 3px 0px black;
 	border-radius:3px;
 	margin:0;
 	width:100px;
+	cursor: pointer;
 	font-family:Verdana, Geneva, Tahoma, sans-serif;
-	
+}
+button:hover {
+	background-color: white !important;
 }
 footer{
 	background-color: beige;
@@ -42,20 +58,28 @@ footer{
 	bottom: 0;
 	width: 100%;
 	font-family:'Courier New', Courier, monospace;
+	left:0;
 }
 </style>
 
 </head>
 <body>
-	<main>
-		<h1>Welcome to my Portfolio</h1>
+	<main class="card">
+
+		<h1>Welcome to my Portfolio</h1><br><br>
 		<p>Hi! I am Ananthakrishnan.😁</p>
 		<p>I am from India.</p>
 		<p>And I love coding and playing minecraft!</p>
 		<p>I love coffee☕!</p><br><br>
-		<button>Say hi !</button><br><br>
+		<button onclick="alert('Hi there! Thanks for visiting my portfolio!')">Say hi!</button>
+		<div class="socials"><br>
+		<span style="background: antiquewhite; color: black; border: 2px solid black; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: bold;">
+  🟢 Status: Coding & drinking coffee ☕
+		</span>
 
+		</div>
 	<footer>Made by Ananthakrishnan</footer>
+	</main>
 </body>
 
 
